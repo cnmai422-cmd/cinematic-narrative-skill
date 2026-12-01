@@ -1,0 +1,4 @@
+interface:
+  display_name: "电影叙事影像"
+  short_description: "将照片或文字转成有故事瞬间的电影静帧，控制身份、镜头、场景、光线与系列连续性"
+  default_prompt: "使用 $trend-image-generator，保留这张照片的主体身份和关键结构，选择合适的电影叙事方向，直接生成一张图片。"
